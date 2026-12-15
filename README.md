@@ -1,2 +1,2 @@
 # cossyra
-strona dla cwiczen 5-
+strona dla cwiczen 12-
